@@ -1,0 +1,240 @@
+/* 🔥 Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+/* 🌙 Page Layout */
+.comments-page {
+  min-height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+  background: #0f172a;
+  color: #fff;
+}
+
+/* 🧱 Left Section */
+.comments-left {
+  flex: 1;
+  min-width: 320px;
+  padding: 40px 20px;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* 📝 Title */
+.comments-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.comments-sub {
+  margin-top: 8px;
+  color: #94a3b8;
+  font-size: 0.95rem;
+}
+
+/* 📥 Form */
+.form-group {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.c-input,
+.c-textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #fff;
+  outline: none;
+  transition: 0.3s;
+}
+
+.c-input:focus,
+.c-textarea:focus {
+  border-color: #6366f1;
+}
+
+/* ❌ Error */
+.c-error {
+  border-color: #ef4444 !important;
+}
+
+.err {
+  font-size: 0.8rem;
+  color: #ef4444;
+  margin-top: 4px;
+}
+
+/* 🔘 Button */
+.c-btn {
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #6366f1;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.c-btn:hover {
+  background: #4f46e5;
+}
+
+/* 📊 Divider */
+.c-divider {
+  margin: 25px 0 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.c-count {
+  background: #6366f1;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.c-count-label {
+  color: #94a3b8;
+}
+
+/* 💬 Comments List */
+.comments-list {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* 🧾 Comment Card */
+.comment-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #1e293b;
+  padding: 14px;
+  border-radius: 12px;
+  position: relative;
+}
+
+/* 👤 Avatar */
+.comment-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #6366f1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* 📄 Body */
+.comment-body {
+  flex: 1;
+}
+
+.comment-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.comment-body p {
+  margin-top: 6px;
+  font-size: 0.95rem;
+}
+
+/* ❌ Delete */
+.comment-delete {
+  background: transparent;
+  border: none;
+  color: #ef4444;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* 🚫 Empty */
+.no-comments {
+  color: #94a3b8;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* 🎨 Right Section */
+.comments-right {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.c-illustration {
+  width: 80%;
+  max-width: 350px;
+  border-radius: 20px;
+  z-index: 2;
+}
+
+.c-blob {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: #6366f1;
+  border-radius: 50%;
+  filter: blur(100px);
+  z-index: 1;
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 768px) {
+  .comments-page {
+    flex-direction: column;
+  }
+
+  .comments-right {
+    order: -1;
+    padding: 20px;
+  }
+
+  .c-illustration {
+    width: 60%;
+  }
+
+  .comments-left {
+    padding: 20px;
+  }
+
+  .comments-title {
+    font-size: 1.6rem;
+  }
+}
+
+/* 📲 Small Mobile */
+@media (max-width: 480px) {
+  .c-btn {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+
+  .comment-card {
+    flex-direction: column;
+  }
+
+  .comment-meta {
+    flex-direction: column;
+    gap: 3px;
+  }
+}
